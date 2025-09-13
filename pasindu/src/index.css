@@ -1,0 +1,30 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  
+
+  color-scheme: light dark;
+  color: rgba(23, 21, 21, 0.87);
+  background-color: darkblue;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+ 
+}
+
+.card{
+  width: 550px;
+  border-radius: 1rem;
+  height: 450px;
+  background-color: rgb(230, 222, 222);
+img{
+  border-radius: 1rem;
+  padding: 80px;
+}
+}
+
+
